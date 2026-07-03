@@ -3,13 +3,6 @@ const { sendError } = require('../utils/responseHandler');
 
 function protect(req, res, next) {
 
-  //When we sending cookie directly
-  // const header = req.headers.authorization;
-
-
-  // if (!header || !header.startsWith('Bearer ')) {
-  //   return sendError(res, 'Authorization token missing', 401);
-  // }
 
 
   try {

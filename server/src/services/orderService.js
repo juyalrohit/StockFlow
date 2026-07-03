@@ -39,6 +39,9 @@ async function createOrder(payload, actorId = null) {
       });
     }
 
+
+    //Create order
+
     const orderId = await orderRepository.createOrder(connection, {
       orderNumber: buildOrderNumber(),
       customerName: payload.customerName,
@@ -47,6 +50,8 @@ async function createOrder(payload, actorId = null) {
       totalAmount,
       createdBy: actorId
     });
+
+    //crate particular order 
 
     for (const item of normalizedItems) {
       await orderRepository.createOrderItem(connection, {

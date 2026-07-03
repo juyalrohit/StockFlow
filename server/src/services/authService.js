@@ -10,6 +10,7 @@ async function registerUser(payload) {
   }
 
   const passwordHash = await bcrypt.hash(payload.password, 10);
+  
   const [result] = await getPool().execute(
     'INSERT INTO users (name, email, password_hash, role) VALUES (?, ?, ?, ?)',
     [payload.name, payload.email, passwordHash, payload.role || 'staff']

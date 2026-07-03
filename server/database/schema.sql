@@ -1,6 +1,14 @@
 CREATE DATABASE IF NOT EXISTS inventory_management;
 USE inventory_management;
 
+emp
+salary
+
+select name from(select distinct salary from salry where slary < max(salr) limit 1 offset 1) join
+
+Promise.all()
+
+
 CREATE TABLE IF NOT EXISTS users (
   id INT AUTO_INCREMENT PRIMARY KEY,
   name VARCHAR(120) NOT NULL,
